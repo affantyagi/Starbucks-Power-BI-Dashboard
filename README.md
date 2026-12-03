@@ -1,53 +1,96 @@
-# Starbucks Power BI Dashboard
 
-An interactive portfolio project exploring Starbucks beverage nutrition, menu categories and the geographic distribution of stores in the supplied datasets.
+# ☕ Starbucks Power BI Dashboard
 
-## Dashboard preview
+## 📌 Project Overview
 
-![Starbucks dashboard](Assets/dashboard-preview.png)
+An interactive Power BI dashboard designed to analyze Starbucks beverage nutrition, caffeine content, beverage categories, and global store locations.
 
-[Watch the dashboard demonstration](Assets/dashboard-demo.mp4)
+## 📊 Dashboard Preview
 
-## Features
+![Starbucks Dashboard](dashboard-preview.png)
 
-- Four KPI cards: distinct beverages, average sugar, calories and caffeine.
-- Beverage-category calorie comparison and category distribution.
-- Average caffeine by beverage and Top 5 beverages ranked by average caffeine.
-- Beverage category share donut chart.
-- ArcGIS map showing geographic store locations.
-- Interactive protein range and beverage preparation slicers.
-- Custom Starbucks-inspired dashboard theme.
+## 🎥 Project Demonstration
 
-## Datasets
+[Watch Dashboard Demo](dashboard-demo.mp4)
 
-| File | Records | Description |
-| --- | ---: | --- |
-| [starbucks.csv](Dataset/starbucks.csv) | 242 | Beverage nutrition and preparation variants; 33 distinct beverages across 9 categories. |
-| [directory.csv](Dataset/directory.csv) | 25,600 | Store directory records across 73 distinct country codes. |
+## 🎯 Project Objectives
 
-The datasets are supplied with the project. Their original source, snapshot date and redistribution terms have not been verified. They should not be treated as current Starbucks operational data.
+- Analyze beverage nutritional information.
+- Compare calories across beverage categories.
+- Identify beverages with the highest average caffeine content.
+- Explore Starbucks store locations across countries.
+- Create an interactive and visually appealing dashboard.
 
-## Dashboard observations
+## 📈 Key Performance Indicators
 
-The recorded dashboard displays 33 beverages, average sugar of 33.02 g, average calories of 194.30 kcal and average caffeine of 81 mg. Brewed Coffee is ranked first by displayed average caffeine (294 mg), followed by Caffè Americano (188 mg). These are report outputs, not independently validated calculations; raw CSV averages differ from the report values and should be reconciled before treating them as definitive. The category distribution and category share may use different counting definitions; confirm their aggregations and label them accordingly.
+| KPI | Dashboard Value |
+|---|---:|
+| Total Beverages | 33 |
+| Average Sugar | 33.02 g |
+| Average Calories | 194.30 kcal |
+| Average Caffeine | 81 mg |
 
-## Tools and skills
+## 🔍 Key Insights
 
-Microsoft Power BI Desktop, Power Query, DAX measures, interactive slicers, Top N filtering, data visualization and ArcGIS for Power BI.
+- Brewed Coffee has the highest displayed average caffeine content of 294 mg.
+- Caffè Americano has an average caffeine content of 188 mg.
+- The beverage dataset contains 33 distinct beverages across 9 categories.
+- The store directory contains 25,600 records across 73 country codes.
 
-## How to open
+## 📊 Dashboard Features
 
-1. Download the repository and open `Starbucks project.pbix` in Power BI Desktop.
-2. If refresh fails, use **Transform data > Data source settings > Change Source** to point the queries to the CSV files in `Dataset/`.
-3. Refresh the report and test the protein and beverage preparation slicers. ArcGIS requires internet access and may depend on local settings.
-4. Review measures, filters and category-count definitions before relying on the numbers.
+- Interactive KPI cards
+- Average calories by beverage category
+- Global store location map
+- Beverage category distribution
+- Average caffeine analysis
+- Top 5 highest caffeine beverages
+- Beverage category share
+- Protein range slicer
+- Beverage preparation dropdown slicer
 
-## Repository contents
+## 🛠️ Tools and Technologies
 
-- `Starbucks project.pbix` — editable Power BI report.
-- `Dataset/` — source CSV files.
-- `Assets/` — dashboard preview, design template and demo recording.
+- Microsoft Power BI
+- Power Query
+- DAX
+- CSV Datasets
+- Data Cleaning
+- Data Visualization
+- ArcGIS Maps
+- Interactive Filtering
 
-## Disclaimer
+## 📁 Project Files
 
-Independent educational portfolio project; not affiliated with or endorsed by Starbucks. Brand assets belong to their respective owners. Verify data and image reuse permissions before publishing publicly. No license is asserted over third-party assets.
+| File | Description |
+|---|---|
+| [Power BI Dashboard](Starbucks%20project.pbix) | Editable Power BI project |
+| [Beverage Dataset](starbucks.csv) | Beverage nutritional information |
+| [Store Dataset](directory.csv) | Global store directory |
+| [Dashboard Preview](dashboard-preview.png) | Completed dashboard screenshot |
+| [Dashboard Template](dashboard-template.webp) | Dashboard background design |
+| [Dashboard Demo](dashboard-demo.mp4) | Project demonstration video |
+
+## 🚀 How to Use
+
+1. Download this repository.
+2. Open the PBIX file in Power BI Desktop.
+3. If required, update the CSV file paths using Data Source Settings.
+4. Refresh the dataset.
+5. Explore the dashboard using interactive slicers.
+
+## 📝 Data Notes
+
+This project uses supplied historical datasets. Dashboard values reflect the recorded report and may differ from raw dataset averages. Dataset sources, redistribution permissions, and calculation definitions should be verified before further use.
+
+## ⚠️ Disclaimer
+
+This is an independent educational and portfolio project. It is not affiliated with or endorsed by Starbucks. All brand assets belong to their respective owners.
+
+## 👤 Author
+
+**Affan Tyagi**
+
+Aspiring Data Analyst
+
+[GitHub Profile](https://github.com/affantyagi)
